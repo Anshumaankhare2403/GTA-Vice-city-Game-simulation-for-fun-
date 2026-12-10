@@ -1,0 +1,46 @@
+{
+  "appId": "com.vicecity3d.game",
+  "productName": "Vice City 3D",
+  "asar": true,
+  "compression": "store",
+  "directories": {
+    "output": "pc/installer"
+  },
+  "files": [
+    "pc/main.cjs",
+    "pc/preload.cjs",
+    "pc/dist/**/*",
+    "package.json",
+    "!node_modules/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "VcMap",
+      "to": "VcMap",
+      "filter": ["**/*"]
+    },
+    {
+      "from": "Cars",
+      "to": "Cars",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "signAndEditExecutable": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Vice City 3D",
+    "artifactName": "Vice-City-3D-Setup-${version}.${ext}"
+  }
+}

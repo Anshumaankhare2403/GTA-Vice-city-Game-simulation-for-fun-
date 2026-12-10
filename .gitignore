@@ -1,4 +1,9 @@
 node_modules/
 dist/
+web/dist/
+pc/dist/
+pc/installer/
+VcMap/
+Cars/
 .DS_Store
 *.local
